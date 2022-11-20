@@ -10,7 +10,7 @@ I had resigned myself to a practice that always included using RBAC, as the base
 
 Since that time the ABAC feature[3] has integrated into the Apache Fortress[4] authorization system. In the future, it may be expanded additional attribute mappings, to control things like limits. How many units of the product can be shipped, withdrawn, added, removed, etc.
 
-[1] https://csrc.nist.gov/projects/role-based-access-control
-[2] https://www.researchgate.net/publication/3834869_A_resource_access_decision_service_for_CORBA-based_distributed_systems
-[3] https://issues.apache.org/jira/browse/FC-235
-[4] https://directory.apache.org/fortress/
+[1] https://csrc.nist.gov/projects/role-based-access-control 
+[2] https://www.researchgate.net/publication/3834869_A_resource_access_decision_service_for_CORBA-based_distributed_systems 
+[3] https://issues.apache.org/jira/browse/FC-235 
+[4] https://directory.apache.org/fortress/ 
