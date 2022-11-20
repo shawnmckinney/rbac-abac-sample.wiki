@@ -1,6 +1,6 @@
 # ABOUT RBAC & ABAC
 
-I've been a security architect for over 20 years. Before the NIST Role-Based Access Control model[1] (RBAC) became widely used, we still had a need for what was called: "Dynamic Authorization" (DA). Where arbitrary attributes can be injected into the policy decision. As RBAC gained traction it became broadly applied and worked pretty well for many use cases. But, it didn't satisfy the DA problem.
+Before the NIST Role-Based Access Control model[1] (RBAC) became widely used, we still had a need for what was called: "Dynamic Authorization" (DA). Where arbitrary attributes can be injected into the policy decision. As RBAC gained traction it became broadly applied and worked pretty well for many use cases. But, it didn't satisfy the DA problem.
 
 To get at its root, we must understand the cause — context. What’s contextual data? Anything that differentiates one situation from another for a given decision. e.g., organization, location, account. We experimented with things like rules engines. The DA module would become embedded as a product feature, differentiating it from its competitors. Early attempts to standardize included CORBA's Resource Access Decision[2] (RAD). While being useful within a specific technology stack, i.e. CORBA, the implementation was not widely accepted nor usable outside of it. This pattern repeated and DA remained in the application and couldn't be distilled into a framework. The reasons are numerous, including complexity, performance issues and integrity of the security policy.
 
